@@ -2,7 +2,7 @@
 title: "Finding 'the one': Compatibility, similarity, and relationship science"
 collection: talks
 type: "Talk"
-permalink: /talks/big-brain
+permalink: /talks/big-brain/
 venue: "Big Brain"
 date: 2026-07-22
 location: "San Francisco, CA, USA"
