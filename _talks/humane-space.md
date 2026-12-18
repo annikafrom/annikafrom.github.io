@@ -2,7 +2,7 @@
 title: "Finding common ground"
 collection: talks
 type: "App"
-permalink: /talks/big-brain
+permalink: /talks/humane-space/
 venue: "The Humane Space"
 date: 2026-12-15
 location: ""
